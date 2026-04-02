@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Registration Page</title>
+    <link rel="stylesheet" href="Reg.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Register Page</h2>
+        <form action="Registration.php" method="post">
+            <div class="input-group">
+                <label for="Username">User Name</label>
+                <input type="text" id="Username" name="Username" required>
+            </div>
+
+            
+
+            <div class="input-group">
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+
+            <div class="input-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+
+            <div class="input-group">
+                <label for="confirmpassword">Confirm Password</label>
+                <input type="password" id="confirmpassword" name="confirmpassword" required>
+            </div>
+
+            <button type="submit" class="btn">Register</button>
+
+            
+        </form>
+    </div>
+
+    
+
+</body>
+</html>
